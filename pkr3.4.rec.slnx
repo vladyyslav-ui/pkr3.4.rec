@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pkr3.4.rec/pkr3.4.rec.vcxproj" Id="bfdd932f-08ad-4378-ad34-4a1551a1c4ee" />
+  <Project Path="UnitTest1/UnitTest1.vcxproj" />
+</Solution>
